@@ -1,2 +1,3 @@
 # practice1.1
-3RD REPO
+my 3rd repository 
+autor - Yashi Srivastava
